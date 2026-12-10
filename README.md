@@ -9,13 +9,18 @@ Backend, Systems, Applied ML and AI agents.
 Real time market intelligence that maps news and SEC filings to each investor's holdings and explains why every event reached them.
 
 **[GlassBox Trader](https://github.com/Bendavidian/glassbox-final-project)**
-Explainable algorithmic paper trading system, with exact attribution derived from the models' weights, and a study run on it.
+· Final year project, grade 100, Outstanding Project of the Year
+Explainable algorithmic paper trading system: seven enforced architectural layers, 1,500+ tests, and 500/500 byte identical training and live comparisons.
 
 **[YouTube-style Video Sharing Platform](https://github.com/Bendavidian/YouTube_Project)**
 Full stack video sharing platform with FFmpeg thumbnails, dual token JWT auth and a multi threaded TCP service.
 
 **[Yakarly](https://github.com/Bendavidian/yakarly)** 
 Conversational fee analysis and lead engine that answers with a priced verdict instead of a callback.
+
+## Client work
+
+Alongside my degree I build production systems for small and mid sized businesses: an AI customer service agent on WhatsApp with Shopify integration, a lead platform integrated with an insurance agency's CRM, and an e-commerce platform with ERP integration. Client code is private.
 
 ## Stack
 
