@@ -1,7 +1,7 @@
 # Ben Davidian
 
 Software Engineer · B.Sc. Computer Science, Bar-Ilan University
-Backend, Systems and Applied ML. Looking for a full time role.
+Backend, Systems, Applied ML and AI agents.
 
 ## Featured projects
 
