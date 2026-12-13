@@ -81,6 +81,6 @@ Alongside my degree I build production systems for small and mid sized businesse
 
 ###  Portfolio
 
-**[Portfolio](https://bendavidian.netlify.app/)**
+**[Portfolio](https://bendavidian.netlify.app/gh)**
 
 
